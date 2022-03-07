@@ -1,6 +1,7 @@
 The api documentation goes here
 
 ## Tweets
+### /tweets
 The /tweets URI returns a JSON string with all of the posts made. Here is an example:
 ```
 {"isUser": false, "response": [{"id": 1, "content": "hello world"}, {"id": 2, "content": "Hello there #2"}, {"id": 3, "content": "hello there"}, {"id": 4, "content": "hello there #4"}]}
